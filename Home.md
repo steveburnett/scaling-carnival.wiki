@@ -4,6 +4,8 @@ Welcome to the scaling-carnival wiki!
 
 [Parameters](Parameters)
 
+For more information see [Blank PDF](https://github.com/steveburnett/scaling-carnival/blob/main/pdfs/blank.pdf)
+
 Links:
 
 * [Apache Superset](https://superset.apache.org/)
