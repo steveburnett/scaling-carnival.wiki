@@ -1,3 +1,3 @@
 Welcome to the scaling-carnival wiki!
 
-[Introduction](introduction.md)
+[Introduction](Introduction.md)
