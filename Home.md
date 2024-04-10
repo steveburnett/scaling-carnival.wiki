@@ -2,6 +2,8 @@ Welcome to the scaling-carnival wiki!
 
 [Introduction](Introduction)
 
+[Parameters](Parameters)
+
 Links:
 
 * [Apache Superset](https://superset.apache.org/)
