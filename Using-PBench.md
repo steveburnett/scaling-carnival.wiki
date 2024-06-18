@@ -167,7 +167,7 @@ Flags:
 
 ## pbench run 
 
-For detailed documentation about `pbench run` see [Running PBench](Running-PBench). 
+For more documentation about `pbench run`, see [Running PBench](Running-PBench). 
 
 Run `./pbench run --help` to see the online help for `pbench run`. 
 
