@@ -67,7 +67,27 @@ Use "pbench completion [command] --help" for more information about a command.
 
 ## pbench genconfig
 
-See [Generating Benchmark Configurations](Generating-Benchmark-Configurations). 
+For detailed documentation about `pbench genconfig` see  [Generating Benchmark Configurations](Generating-Benchmark-Configurations). 
+
+Run `./pbench genconfig --help` to see the online help for `pbench genconfig`. 
+
+```
+Generate benchmark cluster configurations
+
+Usage:
+  pbench genconfig [flags] [directory to search recursively for config.json]
+  pbench genconfig [command]
+
+Available Commands:
+  default     Print the built-in default generator parameter file.
+
+Flags:
+  -h, --help                    help for genconfig
+  -p, --parameter-file string   Specifies the parameter file. Use built-in defaults if not specified.
+  -t, --template-dir string     Specifies the template directory. Use built-in template if not specified.
+
+Use "pbench genconfig [command] --help" for more information about a command.
+```
 
 ## pbench help
 
@@ -147,7 +167,7 @@ Flags:
 
 ## pbench run 
 
-* For detailed documentation about `pbench run` see [Running PBench](Running-PBench). 
+For detailed documentation about `pbench run` see [Running PBench](Running-PBench). 
 
 Run `./pbench run --help` to see the online help for `pbench run`. 
 
