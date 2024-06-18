@@ -1,7 +1,5 @@
 This page presents the online help for all pbench commands. 
 
-* For detailed documentation about `pbench genconfig` see [Generating Benchmark Configurations](Generating-Benchmark-Configurations).
-
 ## pbench
 
 Run `./pbench --help` to see the online help for `pbench`. 
